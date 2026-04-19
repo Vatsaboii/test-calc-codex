@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="calculator">
+    <h1>Calculator</h1>
+
+    <div class="input-group">
+      <label for="num1">Number 1</label>
+      <input type="number" id="num1" placeholder="Enter first number" />
+    </div>
+
+    <div class="input-group">
+      <label for="operation">Operation</label>
+      <select id="operation">
+        <option value="add">+ Add</option>
+        <option value="subtract">− Subtract</option>
+        <option value="multiply">× Multiply</option>
+        <option value="divide">÷ Divide</option>
+      </select>
+    </div>
+
+    <div class="input-group">
+      <label for="num2">Number 2</label>
+      <input type="number" id="num2" placeholder="Enter second number" />
+    </div>
+
+    <div class="buttons">
+      <button id="calculateBtn" class="btn-primary">Calculate</button>
+      <button id="clearBtn" class="btn-secondary">Clear</button>
+    </div>
+
+    <div id="result" class="result hidden"></div>
+    <div id="error" class="error hidden"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
